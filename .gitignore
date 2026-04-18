@@ -1,3 +1,14 @@
-Ejericicios varios/Makefile.win
-Ejericicios varios/Practica C++.dev
-Ejericicios varios/Practica C++.layout
+# Ignore build artifacts and editor/project files
+*.exe
+*.o
+*.obj
+*.out
+*.zip
+*.layout
+*.dev
+*.user
+*.suo
+*.cache
+*.log
+.vscode/
+output/
